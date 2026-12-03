@@ -2,6 +2,8 @@
 
 An interactive 3D investor pitch for **Desi Kart**, a trusted marketplace for buying and selling verified second-hand goods in India. Built for Assignment 6.
 
+**Live:** https://dhruv8091.github.io/desi-kart-3d-pitch/
+
 The pitch runs inside the Desi Kart app itself: a 3D phone sits on a marketplace floor, and each chapter's content flies out of its screen as floating cards.
 
 ## Chapters
